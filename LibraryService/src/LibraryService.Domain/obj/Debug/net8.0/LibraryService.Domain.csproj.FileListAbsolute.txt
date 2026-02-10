@@ -1,0 +1,12 @@
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Domain\bin\Debug\net8.0\LibraryService.Domain.deps.json
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Domain\bin\Debug\net8.0\LibraryService.Domain.dll
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Domain\bin\Debug\net8.0\LibraryService.Domain.pdb
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Domain\obj\Debug\net8.0\LibraryService.Domain.csproj.AssemblyReference.cache
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Domain\obj\Debug\net8.0\LibraryService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Domain\obj\Debug\net8.0\LibraryService.Domain.AssemblyInfoInputs.cache
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Domain\obj\Debug\net8.0\LibraryService.Domain.AssemblyInfo.cs
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Domain\obj\Debug\net8.0\LibraryService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Domain\obj\Debug\net8.0\LibraryService.Domain.dll
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Domain\obj\Debug\net8.0\refint\LibraryService.Domain.dll
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Domain\obj\Debug\net8.0\LibraryService.Domain.pdb
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Domain\obj\Debug\net8.0\ref\LibraryService.Domain.dll

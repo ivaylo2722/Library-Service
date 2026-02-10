@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "LibraryService.Domain/1.0.0": {
+        "dependencies": {
+          "MongoDB.Bson": "2.26.0"
+        },
+        "runtime": {
+          "LibraryService.Domain.dll": {}
+        }
+      },
+      "MongoDB.Bson/2.26.0": {
+        "runtime": {
+          "lib/netstandard2.1/MongoDB.Bson.dll": {
+            "assemblyVersion": "2.26.0.0",
+            "fileVersion": "2.26.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LibraryService.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MongoDB.Bson/2.26.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-g4YPC3SHHB4oKqkQdRCh03E9Ex7g/WawFhU5ABtsfkYEjCRMZrEA2jH+bGB1DAlDQ+jweXOdh1S2KkVEaZ5lng==",
+      "path": "mongodb.bson/2.26.0",
+      "hashPath": "mongodb.bson.2.26.0.nupkg.sha512"
+    }
+  }
+}

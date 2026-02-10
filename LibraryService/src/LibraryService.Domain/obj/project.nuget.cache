@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "uPErRx8MXUE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Terzo\\Desktop\\LibraryService\\LibraryService\\src\\LibraryService.Domain\\LibraryService.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Terzo\\.nuget\\packages\\mongodb.bson\\2.26.0\\mongodb.bson.2.26.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,15 @@
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\bin\Debug\net8.0\LibraryService.Application.deps.json
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\bin\Debug\net8.0\LibraryService.Application.dll
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\bin\Debug\net8.0\LibraryService.Application.pdb
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\bin\Debug\net8.0\LibraryService.Domain.dll
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\bin\Debug\net8.0\LibraryService.Domain.pdb
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\obj\Debug\net8.0\LibraryService.Application.csproj.AssemblyReference.cache
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\obj\Debug\net8.0\LibraryService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\obj\Debug\net8.0\LibraryService.Application.AssemblyInfoInputs.cache
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\obj\Debug\net8.0\LibraryService.Application.AssemblyInfo.cs
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\obj\Debug\net8.0\LibraryService.Application.csproj.CoreCompileInputs.cache
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\obj\Debug\net8.0\LibraryS.829532BC.Up2Date
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\obj\Debug\net8.0\LibraryService.Application.dll
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\obj\Debug\net8.0\refint\LibraryService.Application.dll
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\obj\Debug\net8.0\LibraryService.Application.pdb
+C:\Users\Terzo\Desktop\LibraryService\LibraryService\src\LibraryService.Application\obj\Debug\net8.0\ref\LibraryService.Application.dll
